@@ -20,7 +20,7 @@ terraform {
   required_providers {
     grafana = {
       source  = "grafana/grafana"
-      version = "~> 4.46"
+      version = "~> 5.1"
     }
     clickhouse = {
       source  = "ClickHouse/clickhouse"
